@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth scroll-pt-28 motion-reduce:scroll-auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pet&Style: carinho e estilo para a rotina do seu pet. Conheça nossa seleção ilustrativa de acessórios, brinquedos e conforto para cães e gatos.">
+  <meta name="theme-color" content="#174e3c">
+  <title>Pet&Style — Carinho em cada patinha</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-forest: #174e3c;
+      --color-deep: #103d2e;
+      --color-leaf: #e1f18c;
+      --color-mist: #f0f5ed;
+      --color-blush: #f5e0df;
+      --font-sans: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-white font-sans text-forest antialiased">
+  <!-- Símbolo vetorial reutilizado na identidade da loja. -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true"><symbol id="patinha" viewBox="0 0 40 40"><ellipse cx="11" cy="13" rx="4.3" ry="6" transform="rotate(-25 11 13)"/><ellipse cx="21" cy="9" rx="4.3" ry="6"/><ellipse cx="30" cy="15" rx="4.3" ry="6" transform="rotate(28 30 15)"/><path d="M9 29c0-5 6-12 11-12s12 7 12 12c0 7-7 5-12 4S9 36 9 29Z"/></symbol></svg>
+  <a class="sr-only fixed left-4 top-4 z-50 rounded-lg bg-leaf p-4 font-bold focus:not-sr-only" href="#conteudo">Pular para o conteúdo</a>
+  <div class="bg-forest px-5 py-2 text-center text-xs leading-5 tracking-wide text-white sm:text-sm">Para cães, gatos e os humanos apaixonados por eles.</div>
+  <header class="border-b border-forest/10 bg-white">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-5 px-5 py-5 sm:px-8 lg:px-12">
+      <a class="flex items-center gap-2.5 rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" href="#home" aria-label="Pet&Style, início">
+        <span class="flex h-11 w-11 items-center justify-center rounded-2xl bg-forest text-leaf"><svg class="h-8 w-8 fill-current" aria-hidden="true"><use href="#patinha"/></svg></span><span class="text-2xl font-bold tracking-[-.06em]">pet<span class="font-normal">&</span>style<span class="text-lg text-forest/60">.</span></span>
+      </a>
+      <button id="botao-menu" class="flex min-h-11 items-center gap-2 rounded-xl border border-forest/20 px-3 text-sm font-bold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest sm:hidden" type="button" aria-controls="menu" aria-expanded="false"><svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menu</button>
+      <nav id="menu" class="hidden w-full flex-col gap-1 border-t border-forest/10 pt-3 sm:flex sm:w-auto sm:flex-row sm:items-center sm:gap-6 sm:border-0 sm:pt-0 lg:gap-10" aria-label="Navegação principal">
+        <a class="rounded-sm py-3 text-sm font-bold hover:text-forest/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" href="#home">Início</a>
+        <a class="rounded-sm py-3 text-sm font-bold hover:text-forest/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" href="#produtos">Nossos produtos</a>
+        <a class="rounded-sm py-3 text-sm font-bold hover:text-forest/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" href="#depoimentos">Quem ama, conta</a>
+        <a class="rounded-full bg-forest px-5 py-3 text-center text-sm font-bold text-white transition-colors hover:bg-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" href="#contato">Vamos conversar</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <!-- Hero: uma coluna no celular, duas no desktop. -->
+    <section id="home" class="bg-mist" aria-labelledby="titulo-home">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 py-12 sm:px-8 sm:py-16 lg:grid-cols-2 lg:gap-12 lg:px-12 lg:py-16">
+        <div>
+          <p class="mb-5 inline-flex rounded-full border border-forest/20 px-4 py-2 text-xs font-bold tracking-widest">O JEITINHO PET&STYLE DE CUIDAR</p>
+          <h1 id="titulo-home" class="max-w-xl text-[clamp(2rem,11vw,3rem)] leading-[1.08] font-bold tracking-[-.06em] sm:text-6xl lg:text-[4.3rem]">Amor em cada<br>detalhe. Estilo em<br>cada <span class="relative inline-block">patinha.<span class="absolute -bottom-1 left-0 h-2.5 w-full -rotate-2 rounded-full bg-leaf" aria-hidden="true"></span></span></h1>
+          <p class="mt-7 max-w-md text-base leading-7 text-forest/80 sm:text-lg">Para os passeios, as sonecas e todas as pequenas alegrias. Mimos que deixam a rotina do seu melhor amigo ainda mais especial.</p>
+          <a href="#produtos" class="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-forest px-7 py-3.5 text-base font-bold text-white transition-colors hover:bg-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest">Encontre o próximo mimo</a>
+          <div class="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-forest/80"><span class="flex items-center gap-2"><span aria-hidden="true">♡</span> Carinho em primeiro lugar</span><span class="flex items-center gap-2"><svg class="h-4 w-4 fill-current" aria-hidden="true"><use href="#patinha"/></svg> Para cães e gatos</span></div>
+        </div>
+        <div class="relative mx-auto w-full max-w-lg pb-6 pr-4 sm:pr-7 lg:pl-4">
+          <div class="absolute inset-x-5 inset-y-4 rotate-3 rounded-[5rem_5rem_2rem_2rem] bg-leaf" aria-hidden="true"></div>
+          <img class="relative aspect-[10/11] w-full rounded-[5rem_5rem_2rem_2rem] object-cover object-center" src="imagens/hero-cachorro.jpg" alt="Golden retriever sentado ao ar livre segurando uma flor na boca" width="1000" height="1100" fetchpriority="high">
+          <div class="absolute right-0 bottom-0 flex items-center gap-3 rounded-2xl border border-forest/10 bg-white px-5 py-4 shadow-lg shadow-forest/5"><span class="flex h-11 w-11 items-center justify-center rounded-full bg-blush text-2xl" aria-hidden="true">♡</span><p class="text-sm leading-5"><strong class="block">Eles mudam nosso mundo.</strong>A gente cuida do mundinho deles.</p></div>
+        </div>
+      </div>
+    </section>
+    <div class="border-y border-forest/10 bg-white">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-5 px-5 py-7 text-center text-sm font-bold sm:grid-cols-3 sm:px-8 lg:px-12"><p>Mais conforto nas pequenas rotinas</p><p class="sm:border-x sm:border-forest/15">Design que combina com carinho</p><p>Um universo de bons momentos</p></div>
+    </div>
+    <!-- Catálogo: 1, 2 e 4 colunas com breakpoints mobile-first. -->
+    <section id="produtos" class="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-12 lg:py-24" aria-labelledby="titulo-produtos">
+      <div class="mb-9 flex flex-col justify-between gap-5 md:flex-row md:items-end"><div><p class="mb-3 text-xs font-bold tracking-[.16em] text-forest/70">FAVORITOS PARA A ROTINA</p><h2 id="titulo-produtos" class="text-3xl leading-tight font-bold tracking-[-.045em] sm:text-4xl">Pequenos mimos.<br>Grandes rabinhos felizes.</h2></div><p class="max-w-xs text-sm leading-6 text-forest/75">Uma seleção fictícia para ilustrar o nosso jeito de juntar conforto, diversão e estilo.</p></div>
+      <div id="grade-produtos" class="grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+        <article class="group flex min-w-0 flex-col"><div class="relative overflow-hidden rounded-3xl bg-[#f9ecea]"><span class="absolute top-4 left-4 rounded-full bg-white px-3 py-1.5 text-xs font-bold">Para passear</span><img class="aspect-[6/5] h-auto w-full p-3 transition-transform duration-300 group-hover:scale-105 motion-reduce:transform-none" src="imagens/peitoral.svg" alt="Ilustração de peitoral rosa com fechos e argola metálica" width="600" height="520" loading="lazy"></div><div class="flex grow flex-col px-1 pt-5"><p class="text-xs tracking-wider text-forest/65">PASSEIO COM ESTILO</p><h3 class="mt-2 text-lg font-bold">Peitoral Laço de Carinho</h3><p class="mt-2 text-sm leading-6 text-forest/75">Um toque de cor para as aventuras do dia a dia.</p><div class="mt-auto flex items-center justify-between gap-3 pt-5"><p class="text-lg font-bold">R$ 79,90</p><a href="#contato" class="flex h-11 items-center rounded-full border border-forest/25 px-3 text-sm font-bold transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" aria-label="Consultar Peitoral Laço de Carinho">Consultar</a></div></div></article>
+        <article class="group flex min-w-0 flex-col"><div class="relative overflow-hidden rounded-3xl bg-[#f5eee3]"><span class="absolute top-4 left-4 rounded-full bg-white px-3 py-1.5 text-xs font-bold">Para saborear</span><img class="aspect-[6/5] h-auto w-full p-3 transition-transform duration-300 group-hover:scale-105 motion-reduce:transform-none" src="imagens/comedouro.svg" alt="Ilustração de comedouro de cerâmica terracota com ração" width="600" height="520" loading="lazy"></div><div class="flex grow flex-col px-1 pt-5"><p class="text-xs tracking-wider text-forest/65">HORA DO PAPÁ</p><h3 class="mt-2 text-lg font-bold">Comedouro Bom Apetite</h3><p class="mt-2 text-sm leading-6 text-forest/75">Um cantinho especial para o momento mais esperado.</p><div class="mt-auto flex items-center justify-between gap-3 pt-5"><p class="text-lg font-bold">R$ 59,90</p><a href="#contato" class="flex h-11 items-center rounded-full border border-forest/25 px-3 text-sm font-bold transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" aria-label="Consultar Comedouro Bom Apetite">Consultar</a></div></div></article>
+        <article class="group flex min-w-0 flex-col"><div class="relative overflow-hidden rounded-3xl bg-[#eaf2e5]"><span class="absolute top-4 left-4 rounded-full bg-white px-3 py-1.5 text-xs font-bold">Para brincar</span><img class="aspect-[6/5] h-auto w-full p-3 transition-transform duration-300 group-hover:scale-105 motion-reduce:transform-none" src="imagens/bolinha.svg" alt="Ilustração de bolinha verde com detalhes curvos para brincadeiras" width="600" height="520" loading="lazy"></div><div class="flex grow flex-col px-1 pt-5"><p class="text-xs tracking-wider text-forest/65">DIVERSÃO SEM PRESSA</p><h3 class="mt-2 text-lg font-bold">Bolinha Vai e Volta</h3><p class="mt-2 text-sm leading-6 text-forest/75">Para gastar energia e colecionar bons momentos juntos.</p><div class="mt-auto flex items-center justify-between gap-3 pt-5"><p class="text-lg font-bold">R$ 29,90</p><a href="#contato" class="flex h-11 items-center rounded-full border border-forest/25 px-3 text-sm font-bold transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" aria-label="Consultar Bolinha Vai e Volta">Consultar</a></div></div></article>
+        <article class="group flex min-w-0 flex-col"><div class="relative overflow-hidden rounded-3xl bg-[#efebf5]"><span class="absolute top-4 left-4 rounded-full bg-white px-3 py-1.5 text-xs font-bold">Para sonhar</span><img class="aspect-[6/5] h-auto w-full p-3 transition-transform duration-300 group-hover:scale-105 motion-reduce:transform-none" src="imagens/caminha.svg" alt="Ilustração de caminha oval lavanda com almofada macia" width="600" height="520" loading="lazy"></div><div class="flex grow flex-col px-1 pt-5"><p class="text-xs tracking-wider text-forest/65">MODO SONECA ATIVADO</p><h3 class="mt-2 text-lg font-bold">Caminha Nuvem Macia</h3><p class="mt-2 text-sm leading-6 text-forest/75">Um abraço em forma de caminha para recarregar as patinhas.</p><div class="mt-auto flex items-center justify-between gap-3 pt-5"><p class="text-lg font-bold">R$ 189,90</p><a href="#contato" class="flex h-11 items-center rounded-full border border-forest/25 px-3 text-sm font-bold transition-colors hover:bg-mist focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-forest" aria-label="Consultar Caminha Nuvem Macia">Consultar</a></div></div></article>
+      </div>
+      <p class="mt-8 text-xs leading-5 text-forest/65">Produtos, preços e ilustrações demonstrativos. Este catálogo não realiza vendas.</p>
+    </section>
+    <!-- Depoimentos fictícios, sem avaliações reais ou contadores comerciais. -->
+    <section id="depoimentos" class="bg-mist py-16 sm:py-20 lg:py-24" aria-labelledby="titulo-depoimentos"><div class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+      <div class="mb-10 text-center"><p class="mb-3 text-xs font-bold tracking-[.16em] text-forest/70">HISTÓRIAS CHEIAS DE PATINHAS</p><h2 id="titulo-depoimentos" class="text-3xl font-bold tracking-[-.045em] sm:text-4xl">Quem ama, conta.</h2><p class="mx-auto mt-4 max-w-lg text-sm leading-6 text-forest/75">Clientes e relatos fictícios para apresentar o universo Pet&Style.</p></div>
+      <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+        <figure class="flex flex-col rounded-3xl bg-white p-7"><span class="text-4xl leading-none text-forest/50" aria-hidden="true">“</span><blockquote class="mt-3 mb-6 text-base leading-7">O passeio com a Luna ganhou mais cor. Adorei imaginar um acessório que combina tanto com a personalidade dela!</blockquote><figcaption class="mt-auto flex items-center gap-3"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-blush text-sm font-bold">AM</span><span><strong class="block text-sm">Ana Martins</strong><span class="text-xs text-forest/65">Humana da Luna · relato fictício</span></span></figcaption></figure>
+        <figure class="flex flex-col rounded-3xl bg-white p-7"><span class="text-4xl leading-none text-forest/50" aria-hidden="true">“</span><blockquote class="mt-3 mb-6 text-base leading-7">O Bento é especialista em sonecas. Uma caminha macia e bonita tem tudo a ver com o cantinho favorito dele.</blockquote><figcaption class="mt-auto flex items-center gap-3"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-leaf text-sm font-bold">RC</span><span><strong class="block text-sm">Rafael Costa</strong><span class="text-xs text-forest/65">Humano do Bento · relato fictício</span></span></figcaption></figure>
+        <figure class="flex flex-col rounded-3xl bg-white p-7"><span class="text-4xl leading-none text-forest/50" aria-hidden="true">“</span><blockquote class="mt-3 mb-6 text-base leading-7">Aqui em casa, o melhor momento é a hora de brincar. Adorei a proposta de transformar coisas simples em mais carinho.</blockquote><figcaption class="mt-auto flex items-center gap-3"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#e6dff0] text-sm font-bold">JL</span><span><strong class="block text-sm">Júlia Lima</strong><span class="text-xs text-forest/65">Humana do Chico · relato fictício</span></span></figcaption></figure>
+      </div>
+    </div></section>
+    <!-- Contato: duas colunas no desktop, formulário sem backend. -->
+    <section id="contato" class="bg-forest py-16 text-white sm:py-20 lg:py-24" aria-labelledby="titulo-contato"><div class="mx-auto grid max-w-7xl grid-cols-1 gap-10 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20 lg:px-12">
+      <div><p class="mb-4 text-xs font-bold tracking-[.16em] text-leaf">GENTE QUE AMA PETS, ASSIM COMO VOCÊ</p><h2 id="titulo-contato" class="max-w-md text-4xl leading-tight font-bold tracking-[-.045em] sm:text-5xl">Vamos falar<br>sobre o seu <span class="text-leaf">melhor amigo?</span></h2><p class="mt-5 max-w-sm text-base leading-7 text-white/80">Uma dúvida sobre um mimo ou uma ideia para compartilhar? Nossa conversa começa aqui.</p><address class="mt-8 space-y-5 text-base not-italic"><div><span class="mb-1 block text-xs tracking-widest text-leaf">ESCREVA PARA A GENTE</span><a class="break-all rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-leaf" href="mailto:oi@petstyle.example">oi@petstyle.example</a></div><div><span class="mb-1 block text-xs tracking-widest text-leaf">OU PREFIRA UMA CONVERSA</span><a class="rounded-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-leaf" href="tel:+551155550456">(11) 5555-0456</a></div></address><p class="mt-6 text-xs leading-5 text-white/65">Loja fictícia. Os canais de contato são demonstrativos.</p></div>
+      <form id="form-contato" class="rounded-3xl border border-white/20 bg-white/5 p-6 sm:p-8">
+        <h3 class="mb-6 text-xl font-bold">Pode chegar. Somos todo ouvidos.</h3>
+        <div class="mb-5"><label for="nome" class="mb-2 block text-sm font-bold">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="name" required maxlength="100" placeholder="Como você se chama?" class="w-full rounded-xl border border-white/30 bg-white px-4 py-3 text-base text-forest placeholder:text-forest/55 focus:outline-2 focus:outline-offset-2 focus:outline-leaf"></div>
+        <div class="mb-5"><label for="email" class="mb-2 block text-sm font-bold">Seu e-mail</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="voce@exemplo.com" class="w-full rounded-xl border border-white/30 bg-white px-4 py-3 text-base text-forest placeholder:text-forest/55 focus:outline-2 focus:outline-offset-2 focus:outline-leaf"></div>
+        <div class="mb-5"><label for="mensagem" class="mb-2 block text-sm font-bold">Sua mensagem</label><textarea id="mensagem" name="mensagem" rows="4" required maxlength="3000" placeholder="Conte sobre o seu pet ou tire sua dúvida." class="min-h-32 w-full resize-y rounded-xl border border-white/30 bg-white px-4 py-3 text-base text-forest placeholder:text-forest/55 focus:outline-2 focus:outline-offset-2 focus:outline-leaf"></textarea></div>
+        <p id="aviso-formulario" class="mb-5 text-xs leading-5 text-white/75">Demonstração: nenhuma mensagem será enviada ou armazenada.</p>
+        <button type="submit" aria-describedby="aviso-formulario" class="min-h-12 w-full rounded-full bg-leaf px-6 py-3.5 text-base font-bold text-deep transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-leaf">Enviar mensagem</button><p id="status-formulario" class="mt-4 text-sm leading-6 text-leaf empty:hidden" role="status" aria-live="polite"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer class="bg-deep py-7 text-white"><div class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-5 px-5 sm:flex-row sm:items-center sm:px-8 lg:px-12"><a class="flex items-center gap-2 rounded-sm text-xl font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-leaf" href="#home" aria-label="Pet&Style, voltar ao início"><svg class="h-7 w-7 fill-leaf" aria-hidden="true"><use href="#patinha"/></svg>pet&style.</a><p class="text-xs leading-5 text-white/75">© 2026 Pet&Style · Loja fictícia · Projeto acadêmico EBAC.</p><a href="#home" class="rounded-sm text-sm hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-leaf">Voltar ao início</a></div></footer>
+  <script>
+    const botaoMenu = document.getElementById('botao-menu');
+    const menu = document.getElementById('menu');
+    function fecharMenu() {
+      menu.classList.add('hidden');
+      menu.classList.remove('flex');
+      botaoMenu.setAttribute('aria-expanded', 'false');
+    }
+    botaoMenu.addEventListener('click', () => {
+      const aberto = botaoMenu.getAttribute('aria-expanded') !== 'true';
+      menu.classList.toggle('hidden', !aberto);
+      menu.classList.toggle('flex', aberto);
+      botaoMenu.setAttribute('aria-expanded', String(aberto));
+    });
+    menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', fecharMenu));
+    document.addEventListener('keydown', (evento) => {
+      if (evento.key === 'Escape' && botaoMenu.getAttribute('aria-expanded') === 'true') {
+        fecharMenu();
+        botaoMenu.focus();
+      }
+    });
+    window.matchMedia('(min-width: 640px)').addEventListener('change', fecharMenu);
+    const formulario = document.getElementById('form-contato');
+    const statusFormulario = document.getElementById('status-formulario');
+    const camposTexto = [document.getElementById('nome'), document.getElementById('mensagem')];
+    camposTexto.forEach((campo) => campo.addEventListener('input', () => {
+      campo.setCustomValidity(campo.value.trim() ? '' : 'Preencha este campo.');
+    }));
+    formulario.addEventListener('submit', (evento) => {
+      evento.preventDefault();
+      statusFormulario.textContent = 'Demonstração concluída! Os campos foram validados. Nenhuma mensagem foi enviada.';
+    });
+    formulario.addEventListener('input', () => { statusFormulario.textContent = ''; });
+  </script>
+</body>
+</html>
